@@ -100,12 +100,8 @@
         <code>React</code> <code>Django</code> <code>PostgreSQL</code> <code>Stripe</code>
       </p>
       <p align="center">
-        <a href="https://github.com/QuerenciaWeb/super-duper-frontend.git">
-          <img src="https://img.shields.io/badge/Codigo Frontend-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-        </a>
-        <a href="https://github.com/QuerenciaWeb/super-duper-backend.git">
-          <img src="https://img.shields.io/badge/Codigo Backend-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-        </a>
+        <a href="https://github.com/orgs/QuerenciaWeb/repositories">
+          <img src="https://img.shields.io/badge/Ver Código-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
         <a href="https://super-duper-frontend-two.vercel.app/">
           <img src="https://img.shields.io/badge/Ver_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Demo"/>
         </a>
