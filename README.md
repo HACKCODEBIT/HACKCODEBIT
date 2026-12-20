@@ -40,11 +40,11 @@
         ¡Hola! Soy un desarrollador apasionado por crear experiencias web rápidas, accesibles y con gran diseño. Me encanta transformar ideas complejas en productos simples e intuitivos.
       </p>
       <ul>
-        <li>🔭 Actualmente estoy trabajando en <b>Proyectos Web Full Stack</b>.</li>
-        <li>🌱 Estoy perfeccionando mis habilidades en <b>Arquitectura Cloud e Inteligencia Artificial</b>.</li>
-        <li>👯 Busco colaborar en proyectos de <b>Código Abierto (Open Source)</b>.</li>
-        <li>💬 Pregúntame sobre <b>JavaScript, React, Node.js, Python o Diseño UI</b>.</li>
-        <li>⚡ Dato curioso: <i>El café y el modo oscuro son mis mejores aliados para programar ☕</i>.</li>
+        <li> Actualmente estoy trabajando en <b>Proyectos Web Full Stack</b>.</li>
+        <li> Estoy perfeccionando mis habilidades en <b>Arquitectura Cloud e Inteligencia Artificial</b>.</li>
+        <li> Busco colaborar en proyectos de <b>Código Abierto (Open Source)</b>.</li>
+        <li> Pregúntame sobre <b>JavaScript, React, Node.js, Python o Diseño UI</b>.</li>
+        <li> Dato curioso: <i>El café y el modo oscuro son mis mejores aliados para programar ☕</i>.</li>
       </ul>
     </td>
     <td width="40%" align="center" valign="middle">
