@@ -108,9 +108,9 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">📊 Dashboard Analítico AI</h3>
+      <h3 align="center">Videollamadas en tiempo real</h3>
       <p align="center">
-        Aplicación de visualización de métricas empresariales en tiempo real con predicciones automatizadas.
+        Aplicación para conectar en tiempo real videollamadas y chats.
       </p>
       <p align="center">
         <code>Next.js</code> <code>TypeScript</code> <code>Python</code> <code>Tailwind</code>
@@ -119,7 +119,7 @@
         <a href="https://github.com/TU_USUARIO/proyecto-2">
           <img src="https://img.shields.io/badge/Ver_Código-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
         </a>
-        <a href="https://tu-demo.com">
+        <a href="https://frontend-one-theta-95.vercel.app/login">
           <img src="https://img.shields.io/badge/Ver_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Demo" />
         </a>
       </p>
